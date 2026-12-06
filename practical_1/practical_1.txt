@@ -1,0 +1,29 @@
+Aim:  Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Procedure:
+
+1.	Client-Server Architecture is a model in which a client sends a request to a server, and the server sends back a response.
+2.	The two main components are:
+ o	Client: A web browser that sends requests.
+ o	Server: A computer that receives requests and provides information.
+3.	The working of Client-Server Architecture is as follows:
+ o	The user opens a website in the browser.
+ o	The browser sends a request to the server.
+ o	The server processes the request.
+ o	The server sends a response.
+ o	The browser displays the webpage.
+4.	HTTP (Hypertext Transfer Protocol) is used for communication between the client and server.
+5.	To observe HTTP Requests and Responses:
+ o	Open Google Chrome.
+ o	Visit any website.
+ o	Press F12 to open Developer Tools.
+ o	Click on the Network tab.
+ o	Refresh the webpage.
+ o	A list of HTTP requests will appear.
+ o	Click on any request to view its details.
+ o	Open the Headers and Response tabs to observe the information.
+6.	Some important HTTP terms are:
+ o	GET: Used to receive data.
+ o	POST: Used to send data.
+ o	URL: Address of a website.
+ o	Status Code: Shows the result of a request.

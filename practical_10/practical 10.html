@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f4f8;
+        }
+
+        header, footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+        }
+
+        a:focus, button:focus,
+        input:focus, textarea:focus {
+            outline: 3px solid orange;
+        }
+
+        main {
+            padding: 15px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            padding: 10px;
+            width: 90%;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: 2px solid navy;
+            cursor: pointer;
+        }
+
+        .notice {
+            background-color: #e3edff;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to Student Dashboard</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#notices">Notices</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main id="main">
+
+        <section id="home">
+            <h2>Student Dashboard</h2>
+
+            <img src="college.jpg"
+            alt="College campus building"
+            width="250">
+
+            <p>Welcome, Student!</p>
+            <p>Manage your academic activities here.</p>
+
+            <button type="button">Get Started</button>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Mathematics</li>
+            </ul>
+        </section>
+
+        <section id="notices">
+            <h2>Latest Notices</h2>
+
+            <article class="notice">
+                <p>Mid-term examinations will begin soon.</p>
+                <p>Submit practical files on time.</p>
+            </article>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+
+            <form>
+                <label for="name">Student Name:</label>
+                <input type="text" id="name"
+                name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email"
+                name="email" required>
+
+                <label for="message">Your Feedback:</label>
+                <textarea id="message"
+                name="message" required></textarea>
+
+                <br><br>
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p class="notice">
+                Please fill in all required fields.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>College Student Portal</p>
+        <p>All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
