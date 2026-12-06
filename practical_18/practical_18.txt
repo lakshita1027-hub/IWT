@@ -1,0 +1,1 @@
+Aim: To develop a responsive web page layout using the Bootstrap Grid System and Utility Classes.

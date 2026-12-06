@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh 2vw;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            margin: 25px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .news img {
+            width: 100%;
+            height: 30vh;
+            object-fit: cover;
+        }
+
+        .news h2 {
+            color: darkblue;
+        }
+
+        aside {
+            background-color: #e0e0e0;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            .news img {
+                height: 20vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your Source of Latest News</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">National</a>
+        <a href="#">International</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+
+        <main class="news">
+            <h2>Latest Headlines</h2>
+
+            <img src="news.jpg" alt="Latest News">
+
+            <h2>Technology is Changing the World</h2>
+
+            <p>
+                Technology is developing rapidly and changing
+                the way people communicate, learn and work.
+            </p>
+
+            <h3>Education and Innovation</h3>
+
+            <p>
+                New technologies are helping students
+                access information and improve their learning.
+            </p>
+        </main>
+
+        <aside>
+            <h2>Trending News</h2>
+            <p>1. Latest Technology Updates</p>
+            <p>2. Sports News</p>
+            <p>3. National Headlines</p>
+            <p>4. World News</p>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+</html>

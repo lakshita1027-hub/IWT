@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Selectors</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: darkblue;
+            position: relative;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p {
+            color: #555;
+            font-size: 18px;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: orange;
+            color: black;
+        }
+
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+            background-color: #eaf3ff;
+        }
+
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: darkred;
+        }
+
+        .note::before {
+            content: "Note: ";
+            font-weight: bold;
+            color: orange;
+        }
+
+        .note::after {
+            content: " ✔";
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to My Webpage</h1>
+
+        <p>This webpage demonstrates CSS pseudo-classes and pseudo-elements.</p>
+
+        <h2>Our Features</h2>
+
+        <ul>
+            <li>Easy to Use</li>
+            <li>Responsive Design</li>
+            <li>Attractive Layout</li>
+        </ul>
+
+        <p class="note">This webpage uses CSS selectors.</p>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Explore More</button>
+
+    </div>
+
+</body>
+</html>

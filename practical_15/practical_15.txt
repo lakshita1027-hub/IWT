@@ -1,0 +1,1 @@
+Aim: To create a responsive news portal webpage using viewport units, relative units, breakpoints, and media queries.

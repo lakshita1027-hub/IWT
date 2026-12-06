@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff4e6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        .item {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border: 2px solid orange;
+            border-radius: 10px;
+            text-align: center;
+            box-sizing: border-box;
+            flex: 0 1 250px;
+        }
+
+        .item img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .item h2 {
+            color: darkred;
+        }
+
+        .item p {
+            color: #555;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .item {
+                flex: 0 1 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <img src="veg momo.jpg"Momos">
+            <h2>Veg Momos</h2>
+            <p>Steamed momos served with spicy chutney.</p>
+            <p class="price">Rs. 89</p>
+        </div>
+
+        <div class="item">
+            <img src="Veg Cheese Sandwich.jpg" alt="Sandwich">
+            <h2>Grilled Sandwich</h2>
+            <p>Cheesy grilled sandwich with fresh vegetables.</p>
+            <p class="price">Rs. 119</p>
+        </div>
+
+        <div class="item">
+            <img src="hakka noodles.jpg" alt="Noodles">
+            <h2>Hakka Noodles</h2>
+            <p>Delicious noodles tossed with vegetables.</p>
+            <p class="price">Rs. 129</p>
+        </div>
+
+        <div class="item">
+            <img src="cold coffee.jpg" alt="Cold Coffee">
+            <h2>Cold Coffee</h2>
+            <p>Chilled and creamy chocolate coffee.</p>
+            <p class="price">Rs. 99</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

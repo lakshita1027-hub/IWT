@@ -1,0 +1,1 @@
+Aim: To develop a webpage using CSS pseudo-classes and pseudo-elements, including ::before and ::after to insert decorative content without modifying HTML.

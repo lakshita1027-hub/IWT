@@ -1,0 +1,19 @@
+
+header {
+    background-color: teal;
+    padding: 25px;
+}
+
+.destination {
+    background-color: lightblue;
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid teal;
+    width: 300px;
+}
+
+h3 {
+    color: darkred;
+    font-size: 24px;
+    text-decoration: underline;
+}

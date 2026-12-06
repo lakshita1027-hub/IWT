@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+        }
+
+        nav a:hover {
+            background-color: navy;
+        }
+
+        .container {
+            width: 90%;
+            margin: 25px auto;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .content {
+            background-color: white;
+            padding: 20px;
+            flex: 2;
+            min-width: 250px;
+        }
+
+        .sidebar {
+            background-color: white;
+            padding: 20px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        a {
+            color: navy;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>ABC College</h1>
+        <p>Knowledge, Excellence and Success</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <main class="content" id="about">
+            <h2>About Our College</h2>
+            <p>
+                ABC College provides quality education and
+                opportunities for students to develop their skills.
+            </p>
+
+            <h2 id="courses">Our Courses</h2>
+            <ul>
+                <li>Computer Science</li>
+                <li>Information Technology</li>
+                <li>Electronics</li>
+            </ul>
+        </main>
+
+        <aside class="sidebar">
+            <h2>Important Links</h2>
+            <p><a href="#courses">View Courses</a></p>
+            <p><a href="#contact">Contact College</a></p>
+        </aside>
+
+    </div>
+
+    <footer id="contact">
+        <p>ABC College | All Rights Reserved</p>
+        <p>Email: info@abccollege.com</p>
+    </footer>
+
+</body>
+</html>
