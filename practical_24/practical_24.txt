@@ -1,0 +1,1 @@
+Aim: To develop and deploy a responsive college website using HTML5, CSS3 and Bootstrap, applying testing, optimization and deployment techniques.
